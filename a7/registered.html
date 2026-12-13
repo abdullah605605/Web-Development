@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Saved registrations from the A7 registration form.">
+  <title>Registered Users | Abdullah Ansar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <nav class="topbar" aria-label="Main navigation">
+    <a class="brand" href="index.html#home">Abdullah Ansar<span>.</span></a>
+    <div class="nav-links">
+      <a href="index.html#home">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="register.html">Register</a>
+      <a href="registered.html" class="active" aria-current="page">Registered</a>
+    </div>
+  </nav>
+
+  <header class="gallery-hero">
+    <p class="kicker">A7 REGISTRATIONS</p>
+    <h1>Saved <span>users.</span></h1>
+    <p class="lead">View the fictional registrations saved in this browser.</p>
+  </header>
+
+  <main>
+    <section class="saved-data-section" aria-labelledby="saved-data-heading">
+      <h2 id="saved-data-heading">Saved registrations</h2>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col" data-field="name">Name</th>
+              <th scope="col" data-field="email">Email address</th>
+              <th scope="col" data-field="username">Username</th>
+              <th scope="col" data-field="password">Password</th>
+              <th scope="col" data-field="user_type">User type</th>
+              <th scope="col" data-field="terms">Acceptance of the terms of use</th>
+              <th scope="col" data-field="source">Source</th>
+              <th scope="col" data-field="submittedAt">Registration timestamp</th>
+            </tr>
+          </thead>
+          <tbody id="table-rows"></tbody>
+        </table>
+      </div>
+      <button class="register-button clear-button" id="clear-table" type="button">Clear saved data</button>
+      <p id="table-status" role="status"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>ABDULLAH ANSAR</p>
+    <p>Made with HTML &amp; CSS · A7 Personal Website</p>
+    <a href="#top">BACK TO TOP ↑</a>
+  </footer>
+</body>
+</html>
